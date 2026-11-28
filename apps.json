@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.8",
+      "version": "3.2.9",
       "versionDate": "2026-11-29",
-      "size": 11430619,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.8/Spoof.ipa",
+      "size": 11478077,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.9/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.9",
+          "buildVersion": "8",
+          "date": "2026-11-29",
+          "size": 11478077,
+          "sha256": "444d0451c80000558a431f5d86f6d0c73130cd784e846293ff51be9c4c86464b",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.9/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Rutas: límites de OpenStreetMap robustos, plan inmediato y diagnóstico"
+        },
         {
           "version": "3.2.8",
           "buildVersion": "7",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.5/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- P4: elegir y luego conectar con el truco del modo avión; esquema de URL neutro"
-        },
-        {
-          "version": "3.2.4",
-          "buildVersion": "3",
-          "date": "2026-11-28",
-          "size": 11301401,
-          "sha256": "6c6d13670e70003cb8f3379adb3ea44d06f9500755e780883d5e10bf46e3a5f9",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.4/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- P3b: pantalla Diagnóstico en Ajustes (resumen, exportar y borrar)"
         }
       ],
       "appPermissions": {
