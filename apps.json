@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.3",
+      "version": "3.2.4",
       "versionDate": "2026-11-28",
-      "size": 11248816,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.3/Spoof.ipa",
+      "size": 11301401,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.4/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "3",
+          "date": "2026-11-28",
+          "size": 11301401,
+          "sha256": "6c6d13670e70003cb8f3379adb3ea44d06f9500755e780883d5e10bf46e3a5f9",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.4/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- P3b: pantalla Diagnóstico en Ajustes (resumen, exportar y borrar)"
+        },
         {
           "version": "3.2.3",
           "buildVersion": "2",
