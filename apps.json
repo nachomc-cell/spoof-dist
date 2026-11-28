@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.5",
+      "version": "3.2.6",
       "versionDate": "2026-11-28",
-      "size": 11360604,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.5/Spoof.ipa",
+      "size": 11370576,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.6/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.6",
+          "buildVersion": "5",
+          "date": "2026-11-28",
+          "size": 11370576,
+          "sha256": "bcab12bd6cf210239076a5fc5ea6f2cf20242c64dcdfe879f2ff1d82857513bf",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.6/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Ubicación: sin error de conexión al abrir con solo datos móviles"
+        },
         {
           "version": "3.2.5",
           "buildVersion": "4",
