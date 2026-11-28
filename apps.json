@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.10",
+      "version": "3.2.11",
       "versionDate": "2026-11-29",
-      "size": 11634617,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.10/Spoof.ipa",
+      "size": 11660613,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.11/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.11",
+          "buildVersion": "10",
+          "date": "2026-11-29",
+          "size": 11660613,
+          "sha256": "b228374507f542369fb11d7e895b7e630d78e59eef4763ec21ca97f1ecbcc013",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.11/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Rutas: Liquid Glass y navegación más limpia"
+        },
         {
           "version": "3.2.10",
           "buildVersion": "9",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.7/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Fase 2 paso 1: núcleo de movimiento (perfiles, planificador y plan)\n- Fase 2: análisis del movimiento A → B con perfiles de velocidad\n- P5: analizador del registro y guion de pruebas"
-        },
-        {
-          "version": "3.2.6",
-          "buildVersion": "5",
-          "date": "2026-11-28",
-          "size": 11370576,
-          "sha256": "bcab12bd6cf210239076a5fc5ea6f2cf20242c64dcdfe879f2ff1d82857513bf",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.6/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Ubicación: sin error de conexión al abrir con solo datos móviles"
         }
       ],
       "appPermissions": {
