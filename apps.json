@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.4",
+      "version": "3.2.5",
       "versionDate": "2026-11-28",
-      "size": 11301401,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.4/Spoof.ipa",
+      "size": 11360604,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.5/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.5",
+          "buildVersion": "4",
+          "date": "2026-11-28",
+          "size": 11360604,
+          "sha256": "9572486e0e8e5b044e3bc1fda1ef336cd59b993584330901762076cf20618e8b",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.5/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- P4: elegir y luego conectar con el truco del modo avión; esquema de URL neutro"
+        },
         {
           "version": "3.2.4",
           "buildVersion": "3",
