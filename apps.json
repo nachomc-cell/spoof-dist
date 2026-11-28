@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.9",
+      "version": "3.2.10",
       "versionDate": "2026-11-29",
-      "size": 11478077,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.9/Spoof.ipa",
+      "size": 11634617,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.10/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.10",
+          "buildVersion": "9",
+          "date": "2026-11-29",
+          "size": 11634617,
+          "sha256": "ab517379550308871e19984fb5066b7ad4e35113a529bdd2b30c72e014152f51",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.10/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Fase 2 paso 3: interfaz de rutas al estilo de Apple Mapas\n- Analizador: los reinicios de la app no cuentan como cortes"
+        },
         {
           "version": "3.2.9",
           "buildVersion": "8",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.6/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Ubicación: sin error de conexión al abrir con solo datos móviles"
-        },
-        {
-          "version": "3.2.5",
-          "buildVersion": "4",
-          "date": "2026-11-28",
-          "size": 11360604,
-          "sha256": "9572486e0e8e5b044e3bc1fda1ef336cd59b993584330901762076cf20618e8b",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.5/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- P4: elegir y luego conectar con el truco del modo avión; esquema de URL neutro"
         }
       ],
       "appPermissions": {
