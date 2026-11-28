@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.7",
+      "version": "3.2.8",
       "versionDate": "2026-11-29",
-      "size": 11404851,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.7/Spoof.ipa",
+      "size": 11430619,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.8/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.8",
+          "buildVersion": "7",
+          "date": "2026-11-29",
+          "size": 11430619,
+          "sha256": "8279916ee5e624b92ffcf0dd7cfbdb5b6d0c42dc0e7748f2f82bf7e12deac80a",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.8/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Fase 2 paso 2: reproductor de rutas a 1 Hz (modo Coche)"
+        },
         {
           "version": "3.2.7",
           "buildVersion": "6",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.4/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- P3b: pantalla Diagnóstico en Ajustes (resumen, exportar y borrar)"
-        },
-        {
-          "version": "3.2.3",
-          "buildVersion": "2",
-          "date": "2026-11-28",
-          "size": 11248816,
-          "sha256": "759743c899bb5ecd2c074481c6c62f60b273d9d68e5c49022ded1e8ca3893ee1",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.3/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Añade tools/release.sh y excluye spoof-dist del repo\n- Ubicación: recupera la barra superior (favoritos, rutas, importar y buscador)\n- Imagen de Spoof: nombre, interfaz en español y solo ubicación + ajustes\n- P3a: marca como pre_sim las lecturas anteriores al primer envío correcto\n- Icono propio de Spoof\n- P3a: selfcheck cada 30 s en segundo plano y sin reconexión del túnel con simulación activa\n- P3a: registro de diagnóstico persistente\n- Cambia el bundle ID a com.spoof.geo y el nombre visible a Spoof\n- Añade build_ipa.sh y los informes de las fases 0 y 1\n- feat: add Andarium to supported apps\n- chore: remove Xcode test targets\n- fix: add pairing and connection recovery guidance\n- feat: improve script management\n- feat: add a running process picker for JIT by PID\n- Change download link to latest StikDebug release"
         }
       ],
       "appPermissions": {
