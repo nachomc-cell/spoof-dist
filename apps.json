@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.21",
+      "version": "3.2.22",
       "versionDate": "2026-11-29",
-      "size": 12011103,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.21/Spoof.ipa",
+      "size": 12011040,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.22/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.22",
+          "buildVersion": "21",
+          "date": "2026-11-29",
+          "size": 12011040,
+          "sha256": "be624c73a76616538aebda4da59780af0386d3f6fb9c7ab71333e431a600d60b",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.22/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Mapa: con una ruta en pantalla, tocar el mapa no hace nada"
+        },
         {
           "version": "3.2.21",
           "buildVersion": "20",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.18/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Quita el botón de importar coordenadas de la barra superior"
-        },
-        {
-          "version": "3.2.17",
-          "buildVersion": "16",
-          "date": "2026-11-29",
-          "size": 11986002,
-          "sha256": "927e48ae5ed50a0cdad57954f419572f52b5c3bcd67406d3d293b47fd7848e4b",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.17/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Estado en Ajustes y favoritos de lugares con estrella"
         }
       ],
       "appPermissions": {
