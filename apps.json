@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "versionDate": "2026-11-29",
-      "size": 12120174,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.3.0/Spoof.ipa",
+      "size": 12676850,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.4.0/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "27",
+          "date": "2026-11-29",
+          "size": 12676850,
+          "sha256": "516000efab7493ac7113155a8cdf1f59b8cdd67e6c56b65e7c828617247f2a85",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.4.0/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- release.sh: misma versión en la app y sus extensiones\n- Widgets de Spoof (WidgetKit) con estado compartido por App Group\n- Quita las notificaciones de simulación de prueba"
+        },
         {
           "version": "3.3.0",
           "buildVersion": "26",
@@ -52,20 +62,12 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.24/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Navegación plegable y barra oculta al simular un punto"
-        },
-        {
-          "version": "3.2.23",
-          "buildVersion": "22",
-          "date": "2026-11-29",
-          "size": 12045181,
-          "sha256": "2404e9b275675212cb7b13681aca7bb56c7e67f4e790abe4733ee5f5fc4a46fc",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.23/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- \"Cómo llegar\" plegable: deslizar hacia abajo para ver el mapa"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Spoof usa la ubicación para seguir activa en segundo plano mientras simula una ubicación.",
           "NSLocationWhenInUseUsageDescription": "Spoof usa la ubicación para seguir activa en segundo plano mientras simula una ubicación.",
