@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.12",
+      "version": "3.2.13",
       "versionDate": "2026-11-29",
-      "size": 11699660,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.12/Spoof.ipa",
+      "size": 11783913,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.13/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.13",
+          "buildVersion": "12",
+          "date": "2026-11-29",
+          "size": 11783913,
+          "sha256": "8439291e3325ce1c9211bfaa222b6782138cd8b73f06616ab50b0ebc5c8260ef",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.13/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Fase 2 punto 9: salida programada (con los límites de iOS explicados)"
+        },
         {
           "version": "3.2.12",
           "buildVersion": "11",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.9/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Rutas: límites de OpenStreetMap robustos, plan inmediato y diagnóstico"
-        },
-        {
-          "version": "3.2.8",
-          "buildVersion": "7",
-          "date": "2026-11-29",
-          "size": 11430619,
-          "sha256": "8279916ee5e624b92ffcf0dd7cfbdb5b6d0c42dc0e7748f2f82bf7e12deac80a",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.8/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Fase 2 paso 2: reproductor de rutas a 1 Hz (modo Coche)"
         }
       ],
       "appPermissions": {
