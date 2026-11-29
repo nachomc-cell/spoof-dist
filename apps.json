@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.25",
+      "version": "3.2.26",
       "versionDate": "2026-11-29",
-      "size": 12087921,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.25/Spoof.ipa",
+      "size": 12087642,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.26/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.26",
+          "buildVersion": "25",
+          "date": "2026-11-29",
+          "size": 12087642,
+          "sha256": "b4dac52508653f3f28cce8653a1a1774fe9a69f01b9611eabdafa21b73823907",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.26/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Ruta: modo avión antes de IR con solo datos y aviso claro en el error 3"
+        },
         {
           "version": "3.2.25",
           "buildVersion": "24",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.22/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Mapa: con una ruta en pantalla, tocar el mapa no hace nada"
-        },
-        {
-          "version": "3.2.21",
-          "buildVersion": "20",
-          "date": "2026-11-29",
-          "size": 12011103,
-          "sha256": "a4e67add8b36233ce49bbdfd0de87b754085c7b5163002cccfd84a5451de17ec",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.21/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Tarjeta del punto: sin X mientras la simulación está activa"
         }
       ],
       "appPermissions": {
