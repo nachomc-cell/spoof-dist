@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.15",
+      "version": "3.2.16",
       "versionDate": "2026-11-29",
-      "size": 11873135,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.15/Spoof.ipa",
+      "size": 11938926,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.16/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.16",
+          "buildVersion": "15",
+          "date": "2026-11-29",
+          "size": 11938926,
+          "sha256": "8ad8fd5cc79d8535278e08f811f751ee1b24c49a47b1fa99fe0367d89b63b96b",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.16/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Historial de viajes"
+        },
         {
           "version": "3.2.15",
           "buildVersion": "14",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.12/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Fase 2 punto 3: reconexión automática sin límite de tiempo"
-        },
-        {
-          "version": "3.2.11",
-          "buildVersion": "10",
-          "date": "2026-11-29",
-          "size": 11660613,
-          "sha256": "b228374507f542369fb11d7e895b7e630d78e59eef4763ec21ca97f1ecbcc013",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.11/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Rutas: Liquid Glass y navegación más limpia"
         }
       ],
       "appPermissions": {
