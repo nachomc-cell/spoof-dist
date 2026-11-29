@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.23",
+      "version": "3.2.24",
       "versionDate": "2026-11-29",
-      "size": 12045181,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.23/Spoof.ipa",
+      "size": 12068837,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.24/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.24",
+          "buildVersion": "23",
+          "date": "2026-11-29",
+          "size": 12068837,
+          "sha256": "86bba389290fd400ced2a0a472e14bfb29f5a3d4796c29123949369fa868386e",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.24/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Navegación plegable y barra oculta al simular un punto"
+        },
         {
           "version": "3.2.23",
           "buildVersion": "22",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.20/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Recordatorio de renovación y permiso de notificaciones al arrancar"
-        },
-        {
-          "version": "3.2.19",
-          "buildVersion": "18",
-          "date": "2026-11-29",
-          "size": 12000434,
-          "sha256": "336e1a58bdfa932e8427d5e361b16a3f8b10b92ff062a162c1e68edb70c5dc3a",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.19/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Mapa: cerrar el punto, punto azul siempre visible y botón de ubicación"
         }
       ],
       "appPermissions": {
