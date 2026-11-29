@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.22",
+      "version": "3.2.23",
       "versionDate": "2026-11-29",
-      "size": 12011040,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.22/Spoof.ipa",
+      "size": 12045181,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.23/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.23",
+          "buildVersion": "22",
+          "date": "2026-11-29",
+          "size": 12045181,
+          "sha256": "2404e9b275675212cb7b13681aca7bb56c7e67f4e790abe4733ee5f5fc4a46fc",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.23/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- \"Cómo llegar\" plegable: deslizar hacia abajo para ver el mapa"
+        },
         {
           "version": "3.2.22",
           "buildVersion": "21",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.19/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Mapa: cerrar el punto, punto azul siempre visible y botón de ubicación"
-        },
-        {
-          "version": "3.2.18",
-          "buildVersion": "17",
-          "date": "2026-11-29",
-          "size": 11985179,
-          "sha256": "56f1817bfeea3db2d34ce9f5315c14ec97ce30ae035c322714892030d4e7b761",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.18/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Quita el botón de importar coordenadas de la barra superior"
         }
       ],
       "appPermissions": {
