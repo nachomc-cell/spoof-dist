@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.6.0",
+      "version": "3.6.1",
       "versionDate": "2026-11-29",
-      "size": 12916500,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.0/Spoof.ipa",
+      "size": 12938626,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.1/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.6.1",
+          "buildVersion": "30",
+          "date": "2026-11-29",
+          "size": 12938626,
+          "sha256": "a44945507075c844af82c76182918ecc7bd8c37424dd51ecb3a9bd60098ea52b",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.1/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Tutorial: barra inferior con Siguiente y hoja de atajos necesarios"
+        },
         {
           "version": "3.6.0",
           "buildVersion": "29",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.3.0/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Notificaciones locales centralizadas en NotificationManager"
-        },
-        {
-          "version": "3.2.26",
-          "buildVersion": "25",
-          "date": "2026-11-29",
-          "size": 12087642,
-          "sha256": "b4dac52508653f3f28cce8653a1a1774fe9a69f01b9611eabdafa21b73823907",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.26/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Ruta: modo avión antes de IR con solo datos y aviso claro en el error 3"
         }
       ],
       "appPermissions": {
