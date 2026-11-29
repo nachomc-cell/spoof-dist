@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.20",
+      "version": "3.2.21",
       "versionDate": "2026-11-29",
-      "size": 12009789,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.20/Spoof.ipa",
+      "size": 12011103,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.21/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.21",
+          "buildVersion": "20",
+          "date": "2026-11-29",
+          "size": 12011103,
+          "sha256": "a4e67add8b36233ce49bbdfd0de87b754085c7b5163002cccfd84a5451de17ec",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.21/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Tarjeta del punto: sin X mientras la simulación está activa"
+        },
         {
           "version": "3.2.20",
           "buildVersion": "19",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.17/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Estado en Ajustes y favoritos de lugares con estrella"
-        },
-        {
-          "version": "3.2.16",
-          "buildVersion": "15",
-          "date": "2026-11-29",
-          "size": 11938926,
-          "sha256": "8ad8fd5cc79d8535278e08f811f751ee1b24c49a47b1fa99fe0367d89b63b96b",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.16/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Historial de viajes"
         }
       ],
       "appPermissions": {
