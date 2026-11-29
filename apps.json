@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "versionDate": "2026-11-29",
-      "size": 12676850,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.4.0/Spoof.ipa",
+      "size": 12799386,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.5.0/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.5.0",
+          "buildVersion": "28",
+          "date": "2026-11-29",
+          "size": 12799386,
+          "sha256": "5c940ae7e1c856c2321df6578db37dd7a4aba0ac42c8339adff85636aa997165",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.5.0/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Live Activity de la simulación (pantalla de bloqueo e Isla Dinámica)"
+        },
         {
           "version": "3.4.0",
           "buildVersion": "27",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.25/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- LocalDevVPN: se reactiva sola con el Atajo \"VPNOn\""
-        },
-        {
-          "version": "3.2.24",
-          "buildVersion": "23",
-          "date": "2026-11-29",
-          "size": 12068837,
-          "sha256": "86bba389290fd400ced2a0a472e14bfb29f5a3d4796c29123949369fa868386e",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.24/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Navegación plegable y barra oculta al simular un punto"
         }
       ],
       "appPermissions": {
