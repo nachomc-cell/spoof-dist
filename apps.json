@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.17",
+      "version": "3.2.18",
       "versionDate": "2026-11-29",
-      "size": 11986002,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.17/Spoof.ipa",
+      "size": 11985179,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.18/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.18",
+          "buildVersion": "17",
+          "date": "2026-11-29",
+          "size": 11985179,
+          "sha256": "56f1817bfeea3db2d34ce9f5315c14ec97ce30ae035c322714892030d4e7b761",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.18/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Quita el botón de importar coordenadas de la barra superior"
+        },
         {
           "version": "3.2.17",
           "buildVersion": "16",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.14/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Salida programada: modo de espera a pantalla completa"
-        },
-        {
-          "version": "3.2.13",
-          "buildVersion": "12",
-          "date": "2026-11-29",
-          "size": 11783913,
-          "sha256": "8439291e3325ce1c9211bfaa222b6782138cd8b73f06616ab50b0ebc5c8260ef",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.13/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Fase 2 punto 9: salida programada (con los límites de iOS explicados)"
         }
       ],
       "appPermissions": {
