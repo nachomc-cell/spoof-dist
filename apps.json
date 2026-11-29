@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.11",
+      "version": "3.2.12",
       "versionDate": "2026-11-29",
-      "size": 11660613,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.11/Spoof.ipa",
+      "size": 11699660,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.12/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.12",
+          "buildVersion": "11",
+          "date": "2026-11-29",
+          "size": 11699660,
+          "sha256": "032e01592d8dc38aa6d872898c50a201612c675e8ad9ed05006368b179053af4",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.12/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Fase 2 punto 3: reconexión automática sin límite de tiempo"
+        },
         {
           "version": "3.2.11",
           "buildVersion": "10",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.8/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Fase 2 paso 2: reproductor de rutas a 1 Hz (modo Coche)"
-        },
-        {
-          "version": "3.2.7",
-          "buildVersion": "6",
-          "date": "2026-11-29",
-          "size": 11404851,
-          "sha256": "af1d2c9ebd09a56cdc4765cc5a83ce91b5b3a196d7ef6f5da2854a3c0aca4b7c",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.7/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Fase 2 paso 1: núcleo de movimiento (perfiles, planificador y plan)\n- Fase 2: análisis del movimiento A → B con perfiles de velocidad\n- P5: analizador del registro y guion de pruebas"
         }
       ],
       "appPermissions": {
