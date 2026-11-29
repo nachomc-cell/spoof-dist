@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.26",
+      "version": "3.3.0",
       "versionDate": "2026-11-29",
-      "size": 12087642,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.26/Spoof.ipa",
+      "size": 12120174,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.3.0/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "26",
+          "date": "2026-11-29",
+          "size": 12120174,
+          "sha256": "4d290806e8dd2d4bc527cce0d351103109598a511f1f867984019f79536d56d0",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.3.0/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Notificaciones locales centralizadas en NotificationManager"
+        },
         {
           "version": "3.2.26",
           "buildVersion": "25",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.23/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- \"Cómo llegar\" plegable: deslizar hacia abajo para ver el mapa"
-        },
-        {
-          "version": "3.2.22",
-          "buildVersion": "21",
-          "date": "2026-11-29",
-          "size": 12011040,
-          "sha256": "be624c73a76616538aebda4da59780af0386d3f6fb9c7ab71333e431a600d60b",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.22/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Mapa: con una ruta en pantalla, tocar el mapa no hace nada"
         }
       ],
       "appPermissions": {
