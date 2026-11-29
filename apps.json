@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.24",
+      "version": "3.2.25",
       "versionDate": "2026-11-29",
-      "size": 12068837,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.24/Spoof.ipa",
+      "size": 12087921,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.25/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.25",
+          "buildVersion": "24",
+          "date": "2026-11-29",
+          "size": 12087921,
+          "sha256": "655e72925acc993354038edf18ec99156c85b098cf35bf4fa66ba97a83d8995d",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.25/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- LocalDevVPN: se reactiva sola con el Atajo \"VPNOn\""
+        },
         {
           "version": "3.2.24",
           "buildVersion": "23",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.21/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Tarjeta del punto: sin X mientras la simulación está activa"
-        },
-        {
-          "version": "3.2.20",
-          "buildVersion": "19",
-          "date": "2026-11-29",
-          "size": 12009789,
-          "sha256": "7a9a89e42cef55de430e1ad2ddbe6d101b4323fbdec4d28790614d3858a8b293",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.20/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Recordatorio de renovación y permiso de notificaciones al arrancar"
         }
       ],
       "appPermissions": {
