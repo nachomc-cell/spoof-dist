@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.13",
+      "version": "3.2.14",
       "versionDate": "2026-11-29",
-      "size": 11783913,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.13/Spoof.ipa",
+      "size": 11828800,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.14/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.14",
+          "buildVersion": "13",
+          "date": "2026-11-29",
+          "size": 11828800,
+          "sha256": "fd3d1f1da3d5939cf57e4ee1c631a95fac4a22846f49e26f2addef0bc9e807f4",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.14/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Salida programada: modo de espera a pantalla completa"
+        },
         {
           "version": "3.2.13",
           "buildVersion": "12",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.10/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Fase 2 paso 3: interfaz de rutas al estilo de Apple Mapas\n- Analizador: los reinicios de la app no cuentan como cortes"
-        },
-        {
-          "version": "3.2.9",
-          "buildVersion": "8",
-          "date": "2026-11-29",
-          "size": 11478077,
-          "sha256": "444d0451c80000558a431f5d86f6d0c73130cd784e846293ff51be9c4c86464b",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.9/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Rutas: límites de OpenStreetMap robustos, plan inmediato y diagnóstico"
         }
       ],
       "appPermissions": {
