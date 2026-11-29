@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.2.19",
+      "version": "3.2.20",
       "versionDate": "2026-11-29",
-      "size": 12000434,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.19/Spoof.ipa",
+      "size": 12009789,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.20/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.2.20",
+          "buildVersion": "19",
+          "date": "2026-11-29",
+          "size": 12009789,
+          "sha256": "7a9a89e42cef55de430e1ad2ddbe6d101b4323fbdec4d28790614d3858a8b293",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.20/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Recordatorio de renovación y permiso de notificaciones al arrancar"
+        },
         {
           "version": "3.2.19",
           "buildVersion": "18",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.16/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Historial de viajes"
-        },
-        {
-          "version": "3.2.15",
-          "buildVersion": "14",
-          "date": "2026-11-29",
-          "size": 11873135,
-          "sha256": "2609d98a7b3b0865bce57ca1077c669e816ddab6687767adb028fb3dd7e19c62",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.2.15/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Favoritos: rutas guardadas además de lugares"
         }
       ],
       "appPermissions": {
