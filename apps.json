@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.6.1",
-      "versionDate": "2026-11-29",
-      "size": 12938626,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.1/Spoof.ipa",
+      "version": "3.6.2",
+      "versionDate": "2026-12-13",
+      "size": 12929427,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.2/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.6.2",
+          "buildVersion": "31",
+          "date": "2026-12-13",
+          "size": 12929427,
+          "sha256": "3a22dc633ec05a9dbda29c625812df3767234642f8b9d60cf26e54492d80dba9",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.2/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- LocalDevVPN: reconectar abriendo la app en vez del Atajo VPNOn"
+        },
         {
           "version": "3.6.1",
           "buildVersion": "30",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.4.0/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- release.sh: misma versión en la app y sus extensiones\n- Widgets de Spoof (WidgetKit) con estado compartido por App Group\n- Quita las notificaciones de simulación de prueba"
-        },
-        {
-          "version": "3.3.0",
-          "buildVersion": "26",
-          "date": "2026-11-29",
-          "size": 12120174,
-          "sha256": "4d290806e8dd2d4bc527cce0d351103109598a511f1f867984019f79536d56d0",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.3.0/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- Notificaciones locales centralizadas en NotificationManager"
         }
       ],
       "appPermissions": {
