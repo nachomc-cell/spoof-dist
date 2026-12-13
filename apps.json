@@ -8,11 +8,21 @@
       "name": "Spoof",
       "bundleIdentifier": "com.spoof.geo",
       "iconURL": "https://raw.githubusercontent.com/nachomc-cell/spoof-dist/main/icon.png",
-      "version": "3.6.2",
+      "version": "3.7.0",
       "versionDate": "2026-12-13",
-      "size": 12929427,
-      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.6.2/Spoof.ipa",
+      "size": 13120115,
+      "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.7.0/Spoof.ipa",
       "versions": [
+        {
+          "version": "3.7.0",
+          "buildVersion": "32",
+          "date": "2026-12-13",
+          "size": 13120115,
+          "sha256": "b8a8874ddddf4fd2628ee1671759f98c09f524010b82e58fc65077c7ee0bd5c3",
+          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.7.0/Spoof.ipa",
+          "minOSVersion": "17.4",
+          "localizedDescription": "- Favoritos: menú rediseñado y edición de nombre, icono y color"
+        },
         {
           "version": "3.6.2",
           "buildVersion": "31",
@@ -52,16 +62,6 @@
           "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.5.0/Spoof.ipa",
           "minOSVersion": "17.4",
           "localizedDescription": "- Live Activity de la simulación (pantalla de bloqueo e Isla Dinámica)"
-        },
-        {
-          "version": "3.4.0",
-          "buildVersion": "27",
-          "date": "2026-11-29",
-          "size": 12676850,
-          "sha256": "516000efab7493ac7113155a8cdf1f59b8cdd67e6c56b65e7c828617247f2a85",
-          "downloadURL": "https://github.com/nachomc-cell/spoof-dist/releases/download/v3.4.0/Spoof.ipa",
-          "minOSVersion": "17.4",
-          "localizedDescription": "- release.sh: misma versión en la app y sus extensiones\n- Widgets de Spoof (WidgetKit) con estado compartido por App Group\n- Quita las notificaciones de simulación de prueba"
         }
       ],
       "appPermissions": {
